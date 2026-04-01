@@ -1,4 +1,10 @@
 window.addEventListener("load", function () {
+  // 모달창닫기
+  const modalwrap = this.document.querySelector(".modal-wrap");
+  const modalClose = this.document.querySelector(".modalClose");
+  modalClose.addEventListener("click", function () {
+    modalwrap.style.display = "none";
+  });
   // gotop 스크롤 이벤트
   // 변수 선언
   const goTop = this.document.querySelector("#gotop");
@@ -13,7 +19,7 @@ window.addEventListener("load", function () {
   goTop.addEventListener("click", () => {
     this.window.scrollTo({
       top: 0,
-    //   behavior: "smooth",
+      //   behavior: "smooth",
     });
   });
 });
